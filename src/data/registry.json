@@ -1388,11 +1388,19 @@
     "founders": [
       {
         "name": "Jerry Buaba",
-        "role": "Founder",
+        "role": "Co-founder",
         "twitter": "https://x.com/buabaj_",
         "linkedin": "https://www.linkedin.com/in/jerrybuaba/",
         "avatar": "/assets/img/founders/jerry-buaba.jpg",
         "bio": "Jerry is a Ghanaian software engineer based in London, working in R&D for electronic trading. Outside work he spends his curiosity on artificial intelligence, climate science and photography, and he built Margin as a home for that kind of deep, source-backed research."
+      },
+      {
+        "name": "Albert Dugba",
+        "role": "Co-founder",
+        "twitter": "https://x.com/albertdugba__",
+        "linkedin": "https://linkedin.com/in/albertdugba",
+        "avatar": "/assets/img/founders/albert-dugba.jpg",
+        "bio": "Albert is a software engineer based in Accra and the maker of Remold UI. He co-founded Margin with Jerry Buaba."
       }
     ]
   },
@@ -1453,6 +1461,289 @@
         "linkedin": "https://www.linkedin.com/in/danielolukoya",
         "avatar": "",
         "bio": "Daniel is the founder of Spayces, building a business operating system that helps Ghanaian shops and SMEs run their inventory, sales, customers and teams in one place."
+      }
+    ]
+  },
+  {
+    "id": "appyl",
+    "name": "Appyl",
+    "industry": "Learning & Careers",
+    "location": "Ghana",
+    "status": "Waitlist",
+    "description": "An AI job search partner. Appyl finds roles worth your time, builds a work sample that proves you can do the job, and helps you reach the people who can refer you.",
+    "longDescription": "Most candidates send a resume and wait. Appyl rates each job against your real experience, tailors your resume and cover letter, and drafts a work sample for the role from your own experience, so the hiring team sees how you think before the interview.\n\nIt then finds the hiring manager and people on the team who could refer you, writes each message, and tells you when your work is read. Every member gets a dedicated Appyl mailbox, and applications track themselves from the replies companies send to it. Appyl is built for professionals in nonprofit, tech and international development going after remote roles, and is in private beta.",
+    "tags": [
+      "Job search",
+      "AI",
+      "Referrals"
+    ],
+    "founded": "",
+    "url": "https://appyl.ai/",
+    "cta": "Join the beta",
+    "logo": "/assets/img/logos/appyl.png",
+    "socials": {},
+    "founders": [
+      {
+        "name": "Joel Anaman",
+        "role": "Co-founder",
+        "linkedin": "https://www.linkedin.com/in/joelanaman/",
+        "twitter": "https://x.com/jayanaman",
+        "avatar": "/assets/img/founders/joel-anaman.jpg",
+        "bio": "Joel is a pharmacist turned product leader, career coach and former recruiter, and also the founder of Mande. It took him five cold messages over nine months to join Axmed as staff #2 in Ghana, where he went on to refer most of the team that followed."
+      },
+      {
+        "name": "Andrews Asamoah Boateng",
+        "role": "Co-founder",
+        "linkedin": "https://www.linkedin.com/in/aaboateng/",
+        "twitter": "",
+        "avatar": "/assets/img/founders/andrews-asamoah-boateng.jpg",
+        "bio": "Andrews is a pharmacist turned full stack and AI engineer, and builds the Appyl product."
+      }
+    ]
+  },
+  {
+    "id": "dekka",
+    "name": "Dekka",
+    "industry": "Productivity & Tools",
+    "location": "Accra",
+    "status": "Waitlist",
+    "description": "Sovereign cloud and AI infrastructure for Africa, starting in Ghana. Run your apps, databases, servers and AI close to the people who use them, with their data kept in the country.",
+    "longDescription": "Dekka runs your infrastructure from gh-1, its region in Accra, so your product answers users in Ghana faster and their data stays under Ghana's laws. Deploy apps from GitHub onto one canvas, connect managed PostgreSQL, Redis and S3-compatible storage, or take a full Linux virtual server with root over SSH.\n\nIt also offers an OpenAI-compatible AI Gateway with rules about where each project's prompts may go, Veil for finding and redacting Ghanaian personal details in text, and Dekka Sentry, an always-on watch that warns you when an app or server looks under attack. An MCP server and CLI let coding agents like Claude and Cursor set up and deploy projects for you. Dekka is running a pilot, and teams can apply to join.",
+    "tags": [
+      "Cloud",
+      "Infrastructure",
+      "AI",
+      "Developers"
+    ],
+    "founded": "",
+    "url": "https://dekka.cloud/",
+    "cta": "Apply for the pilot",
+    "logo": "/assets/img/logos/dekka.png",
+    "socials": {
+      "twitter": "https://x.com/dekka_cloud",
+      "linkedin": "https://www.linkedin.com/company/dekka-cloud"
+    },
+    "founders": [
+      {
+        "name": "Jerry Buaba",
+        "role": "Co-founder",
+        "twitter": "https://x.com/buabaj_",
+        "linkedin": "https://www.linkedin.com/in/jerrybuaba/",
+        "avatar": "/assets/img/founders/jerry-buaba.jpg",
+        "bio": "Jerry is a Ghanaian software engineer based in London, working in R&D for electronic trading. He co-founded Dekka to give African products a cloud that runs close to the people who use them, and is also the founder of Margin."
+      },
+      {
+        "name": "Selorm J. Akoto",
+        "role": "Co-founder",
+        "linkedin": "https://www.linkedin.com/in/cirlormx/",
+        "twitter": "https://x.com/cirlormx",
+        "avatar": "/assets/img/founders/selorm-akoto.jpg",
+        "bio": "Selorm is a product builder and the founder of Zend, a developer-first messaging platform built in Ghana for global reach. He also co-founded Dekka, sovereign cloud and AI infrastructure built in Ghana."
+      }
+    ]
+  },
+  {
+    "id": "krataa",
+    "name": "Krataa",
+    "industry": "Productivity & Tools",
+    "location": "Accra",
+    "status": "Live",
+    "description": "A business email address for small shops, like hello@yourshop.com, with an SMS the moment something important arrives, on any phone, even with no data.",
+    "longDescription": "Krataa gives small businesses in Ghana a professional email address on their own domain, set up for them with no tech skills needed. When an important email lands, the owner gets an SMS with who it's from and what they said, so they never miss an order or a supplier, even when they're out of data.\n\nPlans are paid with MoMo on MTN, Telecel or AirtelTigo, with no bank card needed. WhatsApp alerts and replies are coming soon, so owners can read and answer email from the chat they already use.",
+    "tags": [
+      "Email",
+      "SMS",
+      "Small business"
+    ],
+    "founded": "2026",
+    "url": "https://krataa.app/",
+    "cta": "Get started",
+    "logo": "/assets/img/logos/krataa.png",
+    "socials": {},
+    "founders": [
+      {
+        "name": "Maxwell Cofie",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/maxwell-cofie",
+        "bio": "Maxwell is a builder and the community architect behind Sandbox Réseau. He built Krataa so small shop owners in Ghana can look established and never miss an important email.",
+        "twitter": "https://x.com/maxwellcofie",
+        "avatar": "/assets/img/founders/maxwell-cofie.jpg"
+      }
+    ]
+  },
+  {
+    "id": "graydocket",
+    "name": "GrayDocket",
+    "industry": "Productivity & Tools",
+    "location": "Ghana",
+    "status": "Live",
+    "description": "Start and run a business in Ghana without the paperwork. GrayDocket handles ORC registration, business name searches and annual returns for you.",
+    "longDescription": "GrayDocket takes founders from idea to a registered business with the Office of the Registrar of Companies. It checks that a business name is free, suggests name ideas, helps you pick the right business type with a one-minute quiz, and files the registration.\n\nOnce you're registered, GrayDocket Agent keeps the business compliant, with annual returns and filings handled for you, so you can focus on running it. Support is available on WhatsApp and email.",
+    "tags": [
+      "Business registration",
+      "Compliance",
+      "Founders"
+    ],
+    "founded": "2025",
+    "url": "https://graydocket.com/",
+    "cta": "Start my business",
+    "logo": "/assets/img/logos/graydocket.png",
+    "socials": {},
+    "founders": [
+      {
+        "name": "Maxwell Cofie",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/maxwell-cofie",
+        "bio": "Maxwell is a builder and the community architect behind Sandbox Réseau. He built GrayDocket to make registering and running a business in Ghana simple.",
+        "twitter": "https://x.com/maxwellcofie",
+        "avatar": "/assets/img/founders/maxwell-cofie.jpg"
+      }
+    ]
+  },
+  {
+    "id": "itinero",
+    "name": "Itinero",
+    "industry": "Commerce",
+    "location": "Accra",
+    "status": "Live",
+    "description": "Turn your favourite trip photos into a beautifully printed hardcover album, with an illustrated cover for the country you visited.",
+    "longDescription": "Itinero makes travel photo books from your camera roll. Pick the photos from a trip, choose an illustrated country cover, put your story in order and add captions in your own words, then preview every page before you order.\n\nAlbums are 8 × 10 inch hardcovers with full-page and editorial layouts, at GHS 650, with delivery available across Accra. They also make a very personal gift.",
+    "tags": [
+      "Photo books",
+      "Travel",
+      "Gifts"
+    ],
+    "founded": "2025",
+    "url": "https://tryitinero.com/",
+    "cta": "Make your album",
+    "logo": "/assets/img/logos/itinero.png",
+    "socials": {},
+    "founders": [
+      {
+        "name": "Maxwell Cofie",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/maxwell-cofie",
+        "bio": "Maxwell is a builder and the community architect behind Sandbox Réseau. He built Itinero to turn trip photos into albums people keep.",
+        "twitter": "https://x.com/maxwellcofie",
+        "avatar": "/assets/img/founders/maxwell-cofie.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kilulu",
+    "name": "Kilulu",
+    "industry": "Learning & Careers",
+    "location": "Ghana",
+    "status": "Waitlist",
+    "description": "Help your child speak Grandma's language. Playful 5-minute lessons for children aged 4 to 10, with words recorded by their own grandparents.",
+    "longDescription": "Kilulu teaches children their family's language through short games with pictures, songs and sounds. Children travel a map, learning a few words at each place, and every lesson ends with a phrase to use together at home that day.\n\nEvery word is recorded by native speakers, and families can add their own recordings, which parents hear and approve first. It starts with Twi, Swahili, Yoruba, Igbo and Ewe, works offline, and has no ads and nothing tracking your child. Kilulu is coming soon to iPhone and iPad.",
+    "tags": [
+      "Kids",
+      "Languages",
+      "Family"
+    ],
+    "founded": "2026",
+    "url": "https://kilulu.app/",
+    "cta": "Join the waitlist",
+    "logo": "/assets/img/logos/kilulu.png",
+    "socials": {},
+    "founders": [
+      {
+        "name": "Maxwell Cofie",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/maxwell-cofie",
+        "bio": "Maxwell is a builder and the community architect behind Sandbox Réseau. He built Kilulu so children can learn their family's language from the people who love them most.",
+        "twitter": "https://x.com/maxwellcofie",
+        "avatar": "/assets/img/founders/maxwell-cofie.jpg"
+      }
+    ]
+  },
+  {
+    "id": "minutes2match",
+    "name": "Minutes 2 Match",
+    "industry": "Events & Experiences",
+    "location": "Accra",
+    "status": "Live",
+    "description": "Date without swiping. Minutes 2 Match gets to know you deeply, then introduces you to one compatible match each week in Accra and Nairobi.",
+    "longDescription": "Members share their values, interests and what they want from life, and Minutes 2 Match introduces them to one compatible person each week, with a note on why they click. Each match comes with date ideas tailored to both people.\n\nIt also hosts curated nights in small groups with balanced ratios, made for conversation. Members are verified, and it runs in Accra and Nairobi.",
+    "tags": [
+      "Dating",
+      "Matchmaking",
+      "Events"
+    ],
+    "founded": "2023",
+    "url": "https://minutes2match.com/",
+    "cta": "Get started",
+    "logo": "/assets/img/logos/minutes2match.png",
+    "socials": {
+      "instagram": "https://www.instagram.com/minutes2match"
+    },
+    "founders": [
+      {
+        "name": "Maxwell Cofie",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/maxwell-cofie",
+        "bio": "Maxwell is a builder and the community architect behind Sandbox Réseau. He built Minutes 2 Match to help people meet through thoughtful introductions instead of swiping.",
+        "twitter": "https://x.com/maxwellcofie",
+        "avatar": "/assets/img/founders/maxwell-cofie.jpg"
+      }
+    ]
+  },
+  {
+    "id": "motorambos",
+    "name": "Motor Ambos",
+    "industry": "Mobility & Travel",
+    "location": "Ghana",
+    "status": "Live",
+    "description": "Keep your car on the road. Papers and reminders, GPS tracking, and roadside help when it stops, for your own car or a whole fleet in Ghana.",
+    "longDescription": "Motor Ambos keeps a car's insurance, roadworthy and licence in one place, with a reminder before each one expires, along with its service and fuel history. A Smart Card opens the car's full record on any phone.\n\nDrivers can see their car on a map, replay its day and get an alert if it moves while parked, with support for over 2,000 GPS trackers. When the car stops, they can find a nearby mechanic and see the call-out fee before calling. Fleet owners get driver payments, every car on a map and profit per car from their phone. It's free for drivers.",
+    "tags": [
+      "Car care",
+      "GPS tracking",
+      "Fleets"
+    ],
+    "founded": "2024",
+    "url": "https://motorambos.com/",
+    "cta": "Add your car",
+    "logo": "/assets/img/logos/motorambos.png",
+    "socials": {},
+    "founders": [
+      {
+        "name": "Maxwell Cofie",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/maxwell-cofie",
+        "bio": "Maxwell is a builder and the community architect behind Sandbox Réseau. He built Motor Ambos to help drivers and fleet owners in Ghana keep their cars on the road.",
+        "twitter": "https://x.com/maxwellcofie",
+        "avatar": "/assets/img/founders/maxwell-cofie.jpg"
+      }
+    ]
+  },
+  {
+    "id": "vellum",
+    "name": "Vellum",
+    "industry": "Fintech",
+    "location": "Ghana",
+    "status": "Live",
+    "description": "Wills and digital legacy planning for Ghanaian families. Write a will, plan for your mobile money, savings and online accounts, and leave clear instructions for the people you love.",
+    "longDescription": "Vellum brings your will, your digital assets and your final instructions together in one plan, so the people you trust know what matters and what to do next.\n\nAlongside a will, it covers the things families in Ghana often can't find later, such as mobile money wallets, savings and online accounts, and keeps your wishes and important details in one place.",
+    "tags": [
+      "Wills",
+      "Estate planning",
+      "Digital legacy"
+    ],
+    "founded": "2026",
+    "url": "https://getvellum.org/",
+    "cta": "Get started",
+    "logo": "/assets/img/logos/vellum.png",
+    "socials": {},
+    "founders": [
+      {
+        "name": "Maxwell Cofie",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/maxwell-cofie",
+        "bio": "Maxwell is a builder and the community architect behind Sandbox Réseau. He built Vellum so Ghanaian families have clear instructions, and less to untangle, when someone they love is gone.",
+        "twitter": "https://x.com/maxwellcofie",
+        "avatar": "/assets/img/founders/maxwell-cofie.jpg"
       }
     ]
   }
